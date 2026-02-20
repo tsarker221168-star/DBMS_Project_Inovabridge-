@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voting System - InnovaBridge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #1e293b;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+    }
+    .login-select {
+      margin-bottom: 2rem;
+    }
+    select {
+      padding: 0.5rem;
+      font-size: 1rem;
+    }
+    .project {
+      border: 1px solid #ccc;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 5px;
+    }
+    .vote-btn {
+      background-color: #3b82f6;
+      color: white;
+      border: none;
+      padding: 0.5rem 1.2rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .vote-btn:hover {
+      background-color: #2563eb;
+    }
+    .result {
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Online Voting System</h1>
+  </header>
+
+  <div class="container">
+    <div class="login-select">
+      <label for="role">Select Your Role:</label>
+      <select id="role">
+        <option value="student">Student</option>
+        <option value="judge">Judge</option>
+      </select>
+    </div>
+
+    <div class="project" id="project1">
+      <h3>Project Alpha</h3>
+      <button class="vote-btn" onclick="vote('project1')">Vote</button>
+      <div class="result" id="result-project1">Total Score: 0</div>
+    </div>
+
+    <div class="project" id="project2">
+      <h3>Project Beta</h3>
+      <button class="vote-btn" onclick="vote('project2')">Vote</button>
+      <div class="result" id="result-project2">Total Score: 0</div>
+    </div>
+  </div>
+
+  <script>
+    const votes = {
+      project1: 0,
+      project2: 0,
+    };
+
+    function vote(projectId) {
+      const role = document.getElementById('role').value;
+      const key = `${projectId}-voted`;
+
+      if (localStorage.getItem(key)) {
+        alert("You've already voted for this project!");
+        return;
+      }
+
+      let value = role === 'judge' ? 2 : 0.5;
+      votes[projectId] += value;
+      document.getElementById(`result-${projectId}`).innerText = `Total Score: ${votes[projectId]}`;
+
+      localStorage.setItem(key, true);
+      alert(`Thank you for voting as a ${role.charAt(0).toUpperCase() + role.slice(1)}!`);
+    }
+  </script>
+</body>
+</html>

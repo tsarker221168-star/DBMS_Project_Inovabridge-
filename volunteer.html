@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Volunteer Application - InnovaBridge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 0;
+      margin: 0;
+    }
+    header {
+      background-color: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    .container {
+      max-width: 700px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1d4ed8;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.3rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    input[type="file"] {
+      padding: 0.3rem;
+    }
+    button {
+      background-color: #3b82f6;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      font-weight: bold;
+      margin-top: 1.5rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2563eb;
+    }
+    .confirmation {
+      margin-top: 2rem;
+      padding: 1rem;
+      border-radius: 6px;
+      background-color: #d1fae5;
+      color: #065f46;
+      font-weight: bold;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Volunteer Application Form</h1>
+</header>
+
+<div class="container">
+  <h2>Be a Proud Volunteer</h2>
+  <form id="volunteerForm">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required />
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="mobile">Mobile Number</label>
+    <input type="text" id="mobile" name="mobile" required />
+
+    <label for="institute">Current Institute</label>
+    <input type="text" id="institute" name="institute" required />
+
+    <label for="department">Department</label>
+    <input type="text" id="department" name="department" required />
+
+    <label for="district">District</label>
+    <input type="text" id="district" name="district" required />
+
+    <label for="passion">Passionate Area</label>
+    <input type="text" id="passion" name="passion" required />
+
+    <label for="tshirt">T-Shirt Size</label>
+    <select id="tshirt" name="tshirt" required>
+      <option value="">--Select Size--</option>
+      <option value="S">Small (S)</option>
+      <option value="M">Medium (M)</option>
+      <option value="L">Large (L)</option>
+      <option value="XL">XL</option>
+      <option value="XXL">XXL</option>
+    </select>
+
+    <label for="pocket">Pocket Bank Number</label>
+    <input type="text" id="pocket" name="pocket" required />
+
+    <label for="experience">Experience Details</label>
+    <textarea id="experience" name="experience" rows="4" placeholder="Share your experience here..." required></textarea>
+
+    <label for="profile">Upload Profile Picture</label>
+    <input type="file" id="profile" name="profile" accept="image/*" required />
+
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <div id="confirmation" class="confirmation">
+    ✅ Thank you for applying! We’ll reach out to you shortly.
+  </div>
+</div>
+
+<script>
+  document.getElementById("volunteerForm").addEventListener("submit", function (e) {
+    e.preventDefault(); // Prevent actual submission (for now)
+    document.getElementById("confirmation").style.display = "block";
+    window.scrollTo(0, document.body.scrollHeight);
+    this.reset(); // clear the form
+  });
+</script>
+
+</body>
+</html>

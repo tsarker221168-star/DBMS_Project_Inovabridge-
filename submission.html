@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Submission - InnovaBridge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background-color: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 2rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background-color: #3b82f6;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .tab-btn:hover {
+      background-color: #2563eb;
+    }
+    .form-section {
+      display: none;
+    }
+    .form-section.active {
+      display: block;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    form label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    form button {
+      background-color: #1e293b;
+      color: white;
+      padding: 0.7rem 1.2rem;
+      border: none;
+      cursor: pointer;
+    }
+    .rules-box {
+      background-color: #f0f9ff;
+      border-left: 5px solid #0ea5e9;
+      padding: 1rem;
+      margin-bottom: 2rem;
+      border-radius: 6px;
+    }
+    .rules-box h3 {
+      color: #0ea5e9;
+      margin-bottom: 0.5rem;
+    }
+    .rules-box ul {
+      margin-left: 1.5rem;
+      list-style: disc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Project Submission</h1>
+  </header>
+
+  <div class="container">
+    <div class="tabs">
+      <button class="tab-btn" onclick="showTab('hardware')">Hardware Project</button>
+      <button class="tab-btn" onclick="showTab('software')">Software Project</button>
+      <button class="tab-btn" onclick="showTab('paper')">Paper Submission</button>
+    </div>
+
+    <!-- Hardware Project Form -->
+    <div id="hardware" class="form-section">
+      <div class="rules-box">
+        <h3>Hardware Project Rules:</h3>
+        <ul>
+          <li>Any kind of microcontroller or processor can be used</li>
+          <li>The project must be innovative</li>
+          <li>Should address real-life problems</li>
+          <li>Must follow sustainability guidelines</li>
+        </ul>
+      </div>
+      <form>
+        <label>Project Name</label>
+        <input type="text" placeholder="Enter project name" required />
+
+        <label>Project Video (Upload or Link)</label>
+        <input type="text" placeholder="Drive or YouTube link" required />
+
+        <label>Related Paper (Upload or Link)</label>
+        <input type="text" placeholder="Provide drive/paper link" required />
+
+        <button type="submit">Submit Hardware Project</button>
+      </form>
+    </div>
+
+    <!-- Software Project Form -->
+    <div id="software" class="form-section">
+      <div class="rules-box">
+        <h3>Software Project Rules:</h3>
+        <ul>
+          <li>Any programming language can be used</li>
+          <li>Must solve a real-life problem</li>
+          <li>Projects should be innovative and efficient</li>
+        </ul>
+      </div>
+      <form>
+        <label>Project Name</label>
+        <input type="text" placeholder="Enter project name" required />
+
+        <label>Video Drive Link</label>
+        <input type="text" placeholder="Drive or YouTube link" required />
+
+        <label>GitHub Repository Link</label>
+        <input type="text" placeholder="GitHub URL" required />
+
+        <label>Related Paper (Upload or Link)</label>
+        <input type="text" placeholder="Provide drive/paper link" required />
+
+        <button type="submit">Submit Software Project</button>
+      </form>
+    </div>
+
+    <!-- Paper Submission Form -->
+    <div id="paper" class="form-section">
+      <div class="rules-box">
+        <h3>Paper Submission Rules:</h3>
+        <ul>
+          <li>Topic must be relevant to innovation or research</li>
+          <li>Model name should be specific</li>
+          <li>Short overview must be explained via video (link required)</li>
+          <li>Must include PDF paper submission</li>
+        </ul>
+      </div>
+      <form>
+        <label>Topic</label>
+        <input type="text" placeholder="Enter paper topic" required />
+
+        <label>Model Name</label>
+        <input type="text" placeholder="Enter model name" required />
+
+        <label>Overview Video Link</label>
+        <input type="text" placeholder="Drive or YouTube link" required />
+
+        <label>PDF Paper Submission Link</label>
+        <input type="text" placeholder="PDF Drive link" required />
+
+        <button type="submit">Submit Paper</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function showTab(tabId) {
+      document.querySelectorAll('.form-section').forEach(tab => {
+        tab.classList.remove('active');
+      });
+      document.getElementById(tabId).classList.add('active');
+    }
+
+    // Show hardware section by default if user comes from #hardware
+    window.onload = function () {
+      const hash = window.location.hash.replace('#', '') || 'hardware';
+      showTab(hash);
+    };
+  </script>
+</body>
+</html>

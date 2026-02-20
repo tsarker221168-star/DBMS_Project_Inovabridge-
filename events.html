@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Events - InnovaBridge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0; padding: 0;
+      color: #333;
+    }
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h1, h2 {
+      color: #1d4ed8;
+    }
+    section {
+      background: white;
+      margin-bottom: 2rem;
+      padding: 1rem 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 0.6rem;
+      line-height: 1.4;
+    }
+    .districts, .industries {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 1rem;
+    }
+    .district-card, .industry-card {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 1rem;
+      background: #fafafa;
+    }
+    .district-card h3, .industry-card h3 {
+      margin-top: 0;
+      color: #2563eb;
+    }
+    .btn-ticket {
+      background-color: #3b82f6;
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 0.5rem;
+      display: inline-block;
+      text-decoration: none;
+    }
+    .btn-ticket:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>InnovaBridge Events</h1>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2>Upcoming Events</h2>
+    <ul>
+      <li><strong>Cumilla Innovation Expo</strong> - Date: 2025-08-15 - Venue: Cumilla Modern High School</li>
+      <li><strong>Dhaka Tech Festival</strong> - Date: 2025-09-05 - Venue: Natore Dream College</li>
+      <li><strong>Khulna Science Fair</strong> - Date: 2025-10-12 - Venue: Khulna Cantonment</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Running Events</h2>
+    <ul>
+      <li><strong>Barisal Green Tech Summit</strong> - Venue: Amrito Law College - Ends: 2025-07-30</li>
+      <li><strong>Chittagong Robotics Challenge</strong> - Venue: Chittagong College - Ends: 2025-07-28</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Event Locations by District</h2>
+    <div class="districts">
+      <div class="district-card">
+        <h3>Cumilla</h3>
+        <p>Venue: Cumilla Modern High School</p>
+      </div>
+      <div class="district-card">
+        <h3>Dhaka</h3>
+        <p>Venue: Natore Dream College</p>
+      </div>
+      <div class="district-card">
+        <h3>Khulna</h3>
+        <p>Venue: Khulna Cantonment</p>
+      </div>
+      <div class="district-card">
+        <h3>Barisal</h3>
+        <p>Venue: Amrito Law College</p>
+      </div>
+      <div class="district-card">
+        <h3>Chittagong</h3>
+        <p>Venue: Chittagong College</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Participating Industries</h2>
+    <div class="industries">
+      <div class="industry-card">
+        <h3>Tech Innovators Ltd.</h3>
+        <p>Specialists in IoT and smart solutions.</p>
+      </div>
+      <div class="industry-card">
+        <h3>Green Energy Corp.</h3>
+        <p>Leaders in sustainable energy development.</p>
+      </div>
+      <div class="industry-card">
+        <h3>RoboMinds</h3>
+        <p>Experts in robotics and automation.</p>
+      </div>
+      <div class="industry-card">
+        <h3>DataVision</h3>
+        <p>Big data and AI analytics company.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>

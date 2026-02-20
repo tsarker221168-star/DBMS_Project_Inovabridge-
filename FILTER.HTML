@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Rankings - InnovaBridge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      margin: 0;
+      padding: 2rem;
+    }
+    h1 {
+      text-align: center;
+      color: #1e293b;
+    }
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin: 2rem 0 1rem;
+      gap: 1rem;
+    }
+    .tab-btn {
+      background-color: #3b82f6;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .tab-btn:hover {
+      background-color: #2563eb;
+    }
+    .ranking-section {
+      display: none;
+    }
+    .ranking-section.active {
+      display: block;
+    }
+    .rank-card {
+      background: white;
+      padding: 1rem;
+      margin: 1rem auto;
+      max-width: 600px;
+      border-left: 8px solid #1e293b;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .rank-title {
+      font-weight: bold;
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #1d4ed8;
+    }
+    .rank-score {
+      font-size: 0.95rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h1>🏆 Project Rankings</h1>
+
+  <div class="tabs">
+    <button class="tab-btn" onclick="showTab('hardware')">Hardware</button>
+    <button class="tab-btn" onclick="showTab('software')">Software</button>
+    <button class="tab-btn" onclick="showTab('paper')">Paper</button>
+  </div>
+
+  <!-- Hardware Rankings -->
+  <div id="hardware" class="ranking-section active">
+    <div class="rank-card">
+      <div class="rank-title">🥇 Champion: Smart Farming System</div>
+      <div class="rank-score">Score: 9.8</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🥈 1st Runner-Up: IoT Air Purifier</div>
+      <div class="rank-score">Score: 9.5</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🥉 2nd Runner-Up: Smart Traffic Signal</div>
+      <div class="rank-score">Score: 9.2</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🏅 3rd Runner-Up: Drone Surveillance</div>
+      <div class="rank-score">Score: 8.9</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🏅 4th Runner-Up: Fire Detection Bot</div>
+      <div class="rank-score">Score: 8.6</div>
+    </div>
+  </div>
+
+  <!-- Software Rankings -->
+  <div id="software" class="ranking-section">
+    <div class="rank-card">
+      <div class="rank-title">🥇 Champion: AI Chatbot</div>
+      <div class="rank-score">Score: 9.9</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🥈 1st Runner-Up: eCommerce System</div>
+      <div class="rank-score">Score: 9.6</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🥉 2nd Runner-Up: Smart Billing App</div>
+      <div class="rank-score">Score: 9.1</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🏅 3rd Runner-Up: Hospital Management</div>
+      <div class="rank-score">Score: 8.8</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🏅 4th Runner-Up: Online Library</div>
+      <div class="rank-score">Score: 8.5</div>
+    </div>
+  </div>
+
+  <!-- Paper Rankings -->
+  <div id="paper" class="ranking-section">
+    <div class="rank-card">
+      <div class="rank-title">🥇 Champion: Cybersecurity in IoT</div>
+      <div class="rank-score">Score: 9.7</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🥈 1st Runner-Up: Renewable Energy Model</div>
+      <div class="rank-score">Score: 9.4</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🥉 2nd Runner-Up: Deepfake Detection</div>
+      <div class="rank-score">Score: 9.0</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🏅 3rd Runner-Up: Brain-Computer Interface</div>
+      <div class="rank-score">Score: 8.7</div>
+    </div>
+    <div class="rank-card">
+      <div class="rank-title">🏅 4th Runner-Up: Satellite Optimization</div>
+      <div class="rank-score">Score: 8.4</div>
+    </div>
+  </div>
+
+  <script>
+    function showTab(tabId) {
+      document.querySelectorAll('.ranking-section').forEach(tab => {
+        tab.classList.remove('active');
+      });
+      document.getElementById(tabId).classList.add('active');
+    }
+  </script>
+</body>
+</html>

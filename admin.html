@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Management Panel - InnovaBridge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background-color: white;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #1d4ed8;
+      margin-bottom: 1rem;
+    }
+    .section {
+      margin-bottom: 2rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 0.75rem;
+      text-align: left;
+    }
+    th {
+      background-color: #f0f0f0;
+    }
+    button {
+      background-color: #3b82f6;
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Admin Management Panel</h1>
+  </header>
+  <div class="container">
+    <div class="section">
+      <h2>All Submissions</h2>
+      <table>
+        <tr>
+          <th>Project Name</th>
+          <th>Category</th>
+          <th>Submitted By</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+        <tr>
+          <td>Smart Irrigation</td>
+          <td>Hardware</td>
+          <td>Rahim</td>
+          <td>Pending</td>
+          <td><button>Approve</button> <button>Reject</button></td>
+        </tr>
+        <tr>
+          <td>Online Voting App</td>
+          <td>Software</td>
+          <td>Karim</td>
+          <td>Approved</td>
+          <td><button>Revoke</button></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>User Management</h2>
+      <table>
+        <tr>
+          <th>User Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Action</th>
+        </tr>
+        <tr>
+          <td>admin1</td>
+          <td>admin1@example.com</td>
+          <td>Admin</td>
+          <td><button>Remove</button></td>
+        </tr>
+        <tr>
+          <td>student123</td>
+          <td>student@example.com</td>
+          <td>Student</td>
+          <td><button>Promote</button> <button>Ban</button></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

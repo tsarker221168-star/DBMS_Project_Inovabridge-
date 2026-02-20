@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support Request - InnovaBridge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    .container {
+      max-width: 600px;
+      margin: 2rem auto;
+      background-color: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1d4ed8;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    form label {
+      display: block;
+      font-weight: bold;
+      margin-top: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    form button {
+      margin-top: 1.5rem;
+      background-color: #3b82f6;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      width: 100%;
+    }
+    form button:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Request Support</h1>
+  </header>
+
+  <div class="container">
+    <h2>Support Request Form</h2>
+    <form id="supportForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+      <label for="projectName">Project Name</label>
+      <input type="text" id="projectName" name="projectName" placeholder="Your project name" required />
+
+      <label for="supportType">Which Support Do You Need?</label>
+      <select id="supportType" name="supportType" required>
+        <option value="" disabled selected>Select support type</option>
+        <option value="mobile_banking">Mobile Banking Integration</option>
+        <option value="paper_funding">Paper Funding Request</option>
+        <option value="social_serving">Social Serving Proposal</option>
+      </select>
+
+      <label for="mobileNumber">Mobile Banking Number (if applicable)</label>
+      <input type="tel" id="mobileNumber" name="mobileNumber" placeholder="e.g. +8801XXXXXXXXX" />
+
+      <button type="submit">Submit Request</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('supportForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      // For demonstration, just alert. Here you can integrate backend or email service.
+      alert('Thank you for your request! Our team will contact you soon.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
